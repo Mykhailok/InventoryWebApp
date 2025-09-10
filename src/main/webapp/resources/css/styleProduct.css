@@ -1,0 +1,131 @@
+.container {
+  position: relative;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: flex-start;
+  align-items: center;
+  max-width: 1200px;
+  min-width: 960px;
+  font-family: 'SF UI Display', serif;
+  font-weight: normal; }
+
+.wrapBattonAdd {
+  width: 100%;
+  margin-top: 40px;
+  text-align: left; }
+
+.btnAdd {
+  position: absolute;
+  top: 100px;
+  left: 23px;
+  width: 200px;
+  padding: 6px 0;
+  display: block;
+  border: 2px outset #dfcdcd;
+  background-color: #ffc200;
+  font-size: 18px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #2ea7e0;
+  border-radius: 20px;
+  outline: 1px transparent;
+  transition: all .5s ease-in;
+  text-decoration: none;
+  z-index: 1020; }
+  .btnAdd:hover {
+    cursor: pointer;
+    background: #fdff00; }
+
+.wrapTable {
+  width: 100%;
+  margin-top: 0;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: flex-start;
+  align-items: center;
+  overflow: auto; }
+  .wrapTable .table {
+    z-index: 1022;
+    width: 99%;
+    margin-bottom: 20px;
+    position: relative; }
+    .wrapTable .table .thead {
+      border-radius: 40px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%; }
+      .wrapTable .table .thead tr {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+        height: 30px;
+        background-color: #ffee17;
+        color: #2ea7e0; }
+        .wrapTable .table .thead tr:last-child {
+          margin-top: 2px;
+          width: 100%;
+          height: 2px; }
+        .wrapTable .table .thead tr th {
+          height: 100%;
+          font-size: 18px;
+          text-transform: uppercase;
+          color: #2ea7e0;
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: center;
+          align-items: center; }
+          .wrapTable .table .thead tr th:nth-child(1), .wrapTable .table .thead tr th:nth-child(7), .wrapTable .table .thead tr th:nth-child(8) {
+            width: 30px; }
+          .wrapTable .table .thead tr th:nth-child(2), .wrapTable .table .thead tr th:nth-child(3), .wrapTable .table .thead tr th:nth-child(4), .wrapTable .table .thead tr th:nth-child(5), .wrapTable .table .thead tr th:nth-child(6) {
+            min-width: 15%; }
+          .wrapTable .table .thead tr th:hover {
+            cursor: pointer; }
+    .wrapTable .table .ttbody {
+      background-color: transparent;
+      padding-bottom: 1px;
+      width: 100%; }
+      .wrapTable .table .ttbody tr {
+        margin-top: 30px;
+        height: 20px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-around;
+        align-items: center; }
+        .wrapTable .table .ttbody tr:nth-child(1) {
+          margin-top: 50px; }
+        .wrapTable .table .ttbody tr td {
+          height: 100%;
+          font-size: 18px;
+          color: #595857;
+          display: flex;
+          flex-flow: row wrap;
+          justify-content: center;
+          align-items: center; }
+          .wrapTable .table .ttbody tr td:nth-child(1), .wrapTable .table .ttbody tr td:nth-child(7), .wrapTable .table .ttbody tr td:nth-child(8) {
+            width: 30px; }
+          .wrapTable .table .ttbody tr td:nth-child(2), .wrapTable .table .ttbody tr td:nth-child(3), .wrapTable .table .ttbody tr td:nth-child(4), .wrapTable .table .ttbody tr td:nth-child(5), .wrapTable .table .ttbody tr td:nth-child(6) {
+            width: 15%; }
+      .wrapTable .table .ttbody .wrapSquaredBut {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center; }
+      .wrapTable .table .ttbody .delBtn,
+      .wrapTable .table .ttbody .btnShowEditPage {
+        width: 29px;
+        height: 29px;
+        background-color: #ffe200;
+        border: 2px outset #e1d2d2;
+        transition: all .3s ease-in;
+        z-index: 1020; }
+      .wrapTable .table .ttbody .delBtn:hover,
+      .wrapTable .table .ttbody .btnShowEditPage:hover {
+        background: #2ea7e0; }
+
+/*# sourceMappingURL=styleProduct.css.map */

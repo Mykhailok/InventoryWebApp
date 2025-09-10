@@ -17,36 +17,50 @@
     <meta name="author" content="">
 
     <title>Admin</title>
+    <link rel="stylesheet" href="${contextPath}/resources/css/reset.css">
+    <link rel="stylesheet" href="${contextPath}/resources/css/font.css">
+    <link rel="stylesheet" href="${contextPath}/resources/css/styleBackgroundMain.css">
+    <link rel="stylesheet" href="${contextPath}/resources/css/styleMainNav.css">
+    <link rel="stylesheet" href="${contextPath}/resources/css/styleAdmin.css">
 
-    <link href="${contextPath}/resources/css/bootstrap.min.css" rel="stylesheet">
-    <link href="${contextPath}/resources/css/common.css" rel="stylesheet">
 </head>
 
 <body>
-<div class="container">
-    <c:if test="${pageContext.request.userPrincipal.name != null}">
-        <form id="logoutForm" method="post" action="${contextPath}/logout">
-            <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}"/>
-        </form>
-        <h6>Admin Page ${pageContext.request.userPrincipal.name} | <a onclick="document.forms['logoutForm'].submit()">Logout</a>
-        </h6>
-    </c:if>
-</div>
+    <div class="fonIcons">
+        <i class="iconsOne"></i>
+        <i class="iconsTwo"></i>
+        <i class="iconsThree"></i>
+        <i class="iconsFour"></i>
+        <i class="iconsFive"></i>
+        <i class="iconsSix"></i>
+        <i class="iconsSeven"></i>
+        <i class="iconsEight"></i>
+        <i class="iconsNine"></i>
+        <i class="iconsTen"></i>
+        <i class="iconsEleven"></i>
+        <i class="iconsTwelve"></i>
+        <i class="iconThirteen"></i>
+        <i class="iconFourteen"></i>
+        <i class="iconFifteen"></i>
+        <i class="iconSixteen"></i>
+        <i class="iconSeventeen"></i>
+        <i class="iconEighteen"></i>
+        <i class="iconNineteen"></i>
+        <i class="iconTwenty"></i>
+        <i class="iconTwentyOne"></i>
+        <i class="iconTwentyTwo"></i>
+        <i class="iconTwentyThree"></i>
+    </div>
 
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
-<script src="${contextPath}/resources/js/bootstrap.min.js"></script>
-
-<a href="${contextPath}">Back to main menu</a>
-
-<br/>
-<br/>
-<a href="${contextPath}/owners/">Owners</a>
-<br/>
-<br/>
-<a href="${contextPath}/products/">Products</a>
-<br/>
-<br/>
-<a href="${contextPath}/users/">Users</a>
+    <div class="container contAdmin">
+        <nav class="mainNav">
+            <a href="<c:url value="/"/>" class="main-nav-link main-menu">Main menu</a>
+            <a href="<c:url value="/products"/>" class="main-nav-link products">Products</a>
+            <%--<a href="<c:url value="/admin"/>" class="main-nav-link admin">Admin</a>--%>
+            <a href="<c:url value="/owners"/>" class="main-nav-link owners">Owners</a>
+            <a href="<c:url value="/users"/>" class="main-nav-link users">Users</a>
+        </nav>
+    </div>
 
 </body>
 </html>
